@@ -19,12 +19,12 @@ msgstr ""
 #. module: sale_discount_display_amount
 #: model_terms:ir.ui.view,arch_db:sale_discount_display_amount.sale_discount_display_amount_document
 msgid "<strong>Discount</strong>"
-msgstr ""
+msgstr "<strong>Remise</strong>"
 
 #. module: sale_discount_display_amount
 #: model_terms:ir.ui.view,arch_db:sale_discount_display_amount.sale_discount_display_amount_document
 msgid "<strong>Total Without Discount</strong>"
-msgstr ""
+msgstr "<strong>Total sans remise</strong>"
 
 #. module: sale_discount_display_amount
 #: model:ir.model.fields,help:sale_discount_display_amount.field_res_config_settings__display_discount_with_tax
@@ -40,7 +40,7 @@ msgstr "Entreprises"
 #. module: sale_discount_display_amount
 #: model:ir.model,name:sale_discount_display_amount.model_res_config_settings
 msgid "Config Settings"
-msgstr ""
+msgstr "Paramètres de configuration"
 
 #. module: sale_discount_display_amount
 #: model:ir.model.fields,field_description:sale_discount_display_amount.field_sale_order__discount_subtotal
@@ -52,13 +52,13 @@ msgstr "Sous-total des remises"
 #. module: sale_discount_display_amount
 #: model:ir.model.fields,field_description:sale_discount_display_amount.field_sale_order__discount_total
 msgid "Discount Total"
-msgstr ""
+msgstr "Total des remises"
 
 #. module: sale_discount_display_amount
 #: model:ir.model.fields,help:sale_discount_display_amount.field_res_config_settings__report_total_without_discount
 #: model_terms:ir.ui.view,arch_db:sale_discount_display_amount.res_config_settings_view_form_report_total_without_discount
 msgid "Display \"Total without discount\" in report"
-msgstr ""
+msgstr "Afficher « Total sans remise » sur le rapport"
 
 #. module: sale_discount_display_amount
 #: model_terms:ir.ui.view,arch_db:sale_discount_display_amount.res_config_settings_view_form_display_discount_with_tax
@@ -69,28 +69,28 @@ msgstr "OFF = Affiche la remise sans TAXE<br/>ON = Affiche la remise avec TAXE"
 #. module: sale_discount_display_amount
 #: model:ir.model.fields,field_description:sale_discount_display_amount.field_sale_order__price_subtotal_no_discount
 msgid "Price Subtotal No Discount"
-msgstr ""
+msgstr "Sous-total sans remise"
 
 #. module: sale_discount_display_amount
 #: model:ir.model.fields,field_description:sale_discount_display_amount.field_sale_order__price_total_no_discount
 msgid "Price Total No Discount"
-msgstr ""
+msgstr "Total sans remise"
 
 #. module: sale_discount_display_amount
 #: model:ir.model.fields,field_description:sale_discount_display_amount.field_res_company__report_total_without_discount
 #: model:ir.model.fields,field_description:sale_discount_display_amount.field_res_config_settings__report_total_without_discount
 msgid "Report Total Without Discount"
-msgstr ""
+msgstr "Total sans remise sur le rapport"
 
 #. module: sale_discount_display_amount
 #: model:ir.model,name:sale_discount_display_amount.model_sale_order
 msgid "Sales Order"
-msgstr ""
+msgstr "Commande de vente"
 
 #. module: sale_discount_display_amount
 #: model:ir.model,name:sale_discount_display_amount.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "Commande de vente"
+msgstr "Ligne de commande de vente"
 
 #. module: sale_discount_display_amount
 #: model:ir.model.fields,field_description:sale_discount_display_amount.field_res_company__display_discount_with_tax
