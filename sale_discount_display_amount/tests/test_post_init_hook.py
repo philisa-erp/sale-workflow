@@ -34,6 +34,7 @@ class TestPostInitHook(TransactionCase):
         )
 
     def test_existing_orders(self):
+        group = self.env["account.tax.group"].create({"name": "Hook group"})
         tax = self.env["account.tax"].create(
             {
                 "name": "Hook 20%",
@@ -41,6 +42,7 @@ class TestPostInitHook(TransactionCase):
                 "amount_type": "percent",
                 "type_tax_use": "sale",
                 "price_include_override": "tax_excluded",
+                "tax_group_id": group.id,
             }
         )
         self.partner = self.env["res.partner"].create({"name": "Customer hook"})

@@ -10,6 +10,7 @@ class TestDiscountDisplay(TransactionCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
+        cls.tax_group = cls.env["account.tax.group"].create({"name": "Test group"})
         cls.tax15 = cls.env["account.tax"].create(
             {
                 "name": "Test 15% excluded",
@@ -17,6 +18,7 @@ class TestDiscountDisplay(TransactionCase):
                 "amount_type": "percent",
                 "type_tax_use": "sale",
                 "price_include_override": "tax_excluded",
+                "tax_group_id": cls.tax_group.id,
             }
         )
         cls.product = cls.env["product.product"].create(
@@ -64,6 +66,7 @@ class TestDiscountDisplay(TransactionCase):
                 "amount": 20.0,
                 "amount_type": "percent",
                 "type_tax_use": "sale",
+                "tax_group_id": self.tax_group.id,
                 **values,
             }
         )
