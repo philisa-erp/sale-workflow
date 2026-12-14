@@ -10,6 +10,8 @@ class TestDiscountDisplay(TransactionCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
+        # a database without chart of accounts has no fiscal country
+        cls.env.company.account_fiscal_country_id = cls.env.ref("base.be")
         cls.tax_group = cls.env["account.tax.group"].create({"name": "Test group"})
         cls.tax15 = cls.env["account.tax"].create(
             {

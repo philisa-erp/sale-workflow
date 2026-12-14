@@ -34,6 +34,8 @@ class TestPostInitHook(TransactionCase):
         )
 
     def test_existing_orders(self):
+        # a database without chart of accounts has no fiscal country
+        self.env.company.account_fiscal_country_id = self.env.ref("base.be")
         group = self.env["account.tax.group"].create({"name": "Hook group"})
         tax = self.env["account.tax"].create(
             {
